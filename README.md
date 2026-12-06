@@ -1,3 +1,116 @@
+
+# Zakat — Explainable Zakat Calculation Engine
+
+![Status](https://img.shields.io/badge/Status-Hackathon_Prototype-orange)
+![Tests](https://img.shields.io/badge/Tests-192_Passed-brightgreen)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-Backend-red)
+![License](https://img.shields.io/badge/License-AGPL--3.0-blue)
+
+Developed during the **Foothill Sidequest Hackathon 2026** at An-Najah National University, Palestine, on December 4–5, 2026.
+
+## Overview
+
+Zakat is an explainable Zakat calculation module integrated into Sure, an open-source personal finance management platform.
+
+The project connects financial data with Zakat eligibility rules, focusing on accuracy, transparency, historical financial analysis, and the Shafi'i school of Islamic jurisprudence.
+
+## Key Features
+
+- **Zakat Calculation Engine:** Rule-based calculation of eligible wealth and estimated Zakat.
+- **Dynamic Nisab:** Official reference source integration with a gold-price fallback.
+- **Hijri Hawl Tracking:** Historical wealth tracking and detection of Hawl interruptions.
+- **Asset Classification:** Identification of eligible, exempt, and unclassified assets.
+- **Multi-Currency Support:** Currency conversion across ILS, USD, and JOD.
+- **Ownership Management:** Ownership percentages and family-level data isolation.
+- **Transaction Analysis:** Differentiation between internal transfers and newly acquired wealth.
+- **Explainable Results:** Transparent calculation breakdowns and rule-based explanations.
+- **Data Validation:** Detection of missing or unverified financial information.
+- **Zakat Dashboard:** Financial summaries, assessment history, and Hawl timeline.
+
+## Engineering Approach
+
+Development was divided into three stages:
+
+1. Research, requirements, architecture, database design, and security.
+2. Zakat rules, calculation engine, Nisab, and Hawl services.
+3. User interface, integration, and quality assurance.
+
+## Tech Stack
+
+- Ruby
+- Ruby on Rails
+- PostgreSQL
+- Redis
+- Docker
+- HTML, CSS & JavaScript
+- Git & GitHub
+- Minitest
+
+## Testing & Quality Assurance
+
+Final targeted Zakat test suite results:
+
+| Metric | Result |
+| --- | ---: |
+| Test runs | 192 |
+| Assertions | 1,965 |
+| Failures | 0 |
+| Errors | 0 |
+| Skipped tests | 0 |
+
+Testing covered calculation accuracy, currency invariance, ownership isolation, historical balances, asset classification, and incomplete financial data.
+
+## Demo Scenario
+
+The following example uses synthetic test data:
+
+| Parameter | Value |
+| --- | ---: |
+| Eligible wealth | 61,160 ILS |
+| Synthetic Nisab | 30,600 ILS |
+| Hawl duration | 355 days |
+| Zakat rate | 2.5% |
+| Calculated Zakat | 1,529 ILS |
+
+## Documentation
+
+- [Project Specification](docs/zakat/spec.md)
+- [System Architecture](docs/zakat/architecture.md)
+- [Database Design](docs/zakat/database_design.md)
+- [Security](docs/zakat/security.md)
+- [Threat Model](docs/zakat/threat_model.md)
+
+## Development Team
+
+- **Carmel** — Zakat Calculation Engine, business logic, testing, and dashboard integration.
+- **Dana** — Backend integration, financial data extraction, and Hawl tracking.
+- **Hala** — Frontend development, UI/UX, timeline, and explainable results.
+
+## Project Status
+
+This project is a hackathon prototype intended for research and demonstration purposes.
+
+Production use requires further validation of religious rules, financial data sources, and calculation policies. It is not a substitute for professional financial advice or an official religious ruling.
+
+## Attribution & License
+
+This project extends the open-source [Sure](https://github.com/we-promise/sure) personal finance platform, which originated from [Maybe Finance](https://github.com/maybe-finance/maybe).
+
+The Zakat module was developed as an independent team contribution during the Foothill Sidequest Hackathon.
+
+This project is not affiliated with or endorsed by Maybe Finance, Inc.
+
+Distributed under the [GNU Affero General Public License v3.0](LICENSE).
+
+---
+
+## Upstream Project — Sure
+
+The original Sure documentation is preserved below.
+
+
+
+
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/we-promise/sure)
 [![View performance data on Skylight](https://badges.skylight.io/typical/s6PEZSKwcklL.svg)](https://oss.skylight.io/app/applications/s6PEZSKwcklL)
 [![Dosu](https://raw.githubusercontent.com/dosu-ai/assets/main/dosu-badge.svg)](https://app.dosu.dev/a72bdcfd-15f5-4edc-bd85-ea0daa6c3adc/ask)
