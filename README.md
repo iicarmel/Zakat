@@ -14,6 +14,25 @@ Zakat is an explainable Zakat calculation module integrated into Sure, an open-s
 
 The project connects financial data with Zakat eligibility rules, focusing on accuracy, transparency, historical financial analysis, and the Shafi'i school of Islamic jurisprudence.
 
+
+## Project Screenshots
+
+### Zakat Dashboard
+![Zakat Dashboard](docs/zakat/zakat-dashboard.png)
+
+### Asset Classification & Ownership
+![Asset Classification](docs/zakat/asset-classification.png)
+
+### Explainable Calculation Breakdown
+![Calculation Breakdown](docs/zakat/zakat-breakdown.png)
+
+### Nisab, Hawl & Final Calculation
+![Nisab and Hawl](docs/zakat/nisab-hawl-calculation.png)
+
+### Incomplete Assessment Detection
+![Incomplete Assessment](docs/zakat/incomplete-assessment.png)
+
+
 ## Key Features
 
 - **Zakat Calculation Engine:** Rule-based calculation of eligible wealth and estimated Zakat.
